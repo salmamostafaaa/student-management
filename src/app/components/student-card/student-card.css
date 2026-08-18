@@ -1,0 +1,105 @@
+.student-card {
+  background: var(--white);
+  border-radius: var(--radius-md);
+  padding: 18px 20px;
+  margin-bottom: 14px;
+  border: 2px solid var(--pink-pale);
+  box-shadow: 0 4px 14px rgba(255, 111, 165, 0.1);
+  transition: transform 0.15s;
+}
+
+.student-card:hover {
+  transform: translateY(-2px);
+}
+
+.student-card.passed {
+  border-color: var(--mint);
+}
+
+.student-card.failed {
+  border-color: var(--coral);
+}
+
+.card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.card-top h4 {
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+.badge {
+  padding: 4px 12px;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.badge.passed {
+  background: var(--mint-soft);
+  color: #1f7a55;
+}
+
+.badge.failed {
+  background: #ffe1e6;
+  color: #c8385a;
+}
+
+.performance {
+  margin: 8px 0 12px;
+  font-weight: 600;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.btn-ghost, .btn-delete {
+  border: none;
+  border-radius: var(--radius-sm);
+  padding: 8px 14px;
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+.btn-ghost {
+  background: var(--lavender-soft);
+  color: #6b3fa0;
+}
+
+.btn-delete {
+  background: #ffe1e6;
+  color: #c8385a;
+}
+
+.btn-ghost:hover {
+  background: var(--lavender);
+  color: white;
+}
+
+.btn-delete:hover {
+  background: var(--coral);
+  color: white;
+}
+
+.details {
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px dashed var(--pink-soft);
+  font-size: 0.88rem;
+  color: var(--text-dark);
+}
+
+.details p {
+  margin: 4px 0;
+}

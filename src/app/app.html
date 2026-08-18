@@ -1,0 +1,15 @@
+<div class="page">
+  <header class="hero">
+    <h1>Student Management System</h1>
+    <p class="subtitle">keep track of your students, simply and sweetly</p>
+  </header>
+
+  <div class="content">
+    <app-student-form (studentAdded)="handleAddStudent($event)"></app-student-form>
+
+    <app-student-list
+      [students]="students"
+      [onDelete]="handleDeleteStudent"
+    ></app-student-list>
+  </div>
+</div>

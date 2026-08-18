@@ -1,0 +1,24 @@
+<div class="student-card" [class.passed]="student.status === 'Passed'" [class.failed]="student.status === 'Failed'">
+  <div class="card-top">
+    <h4>{{ student.name }}</h4>
+    <span class="badge" [class.passed]="student.status === 'Passed'" [class.failed]="student.status === 'Failed'">
+      {{ student.status }}
+    </span>
+  </div>
+
+  <p class="performance">{{ performanceLabel }}</p>
+
+  <div class="actions">
+    <button type="button" class="btn-ghost" (click)="toggleDetails()">
+      {{ showDetails ? 'Hide Details' : 'Show Details' }}
+    </button>
+    <button type="button" class="btn-delete" (click)="delete()">Delete</button>
+  </div>
+
+  @if (showDetails) {
+    <div class="details">
+      <p>Age: {{ student.age }}</p>
+      <p>Grade: {{ student.grade }}</p>
+    </div>
+  }
+</div>

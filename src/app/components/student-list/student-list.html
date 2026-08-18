@@ -1,0 +1,33 @@
+<div class="list-wrapper">
+  <div class="toolbar">
+    <input
+      type="text"
+      class="search-input"
+      placeholder="Search by name..."
+      [(ngModel)]="searchTerm"
+    />
+
+    <button type="button" class="btn-chip" (click)="toggleSort()">
+      Sort by Grade ({{ sortAscending ? 'Asc' : 'Desc' }})
+    </button>
+
+    <button type="button" class="btn-chip" (click)="toggleList()">
+      {{ showList ? 'Hide List' : 'Show List' }}
+    </button>
+  </div>
+
+  <div class="counters">
+    <span class="counter passed">Passed: {{ passedCount }}</span>
+    <span class="counter failed">Failed: {{ failedCount }}</span>
+  </div>
+
+  @if (showList) {
+    @if (filteredStudents.length === 0) {
+      <p class="empty-state">No Students Found</p>
+    } @else {
+      @for (student of filteredStudents; track student.id) {
+        <app-student-card [student]="student" (deleteClicked)="deleteStudent($event)"></app-student-card>
+      }
+    }
+  }
+</div>

@@ -1,0 +1,78 @@
+.list-wrapper {
+  background: var(--white);
+  border-radius: var(--radius-lg);
+  padding: 24px;
+  box-shadow: var(--shadow-soft);
+  border: 2px solid var(--lavender-soft);
+}
+
+.toolbar {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+
+.search-input {
+  flex: 1;
+  min-width: 180px;
+  padding: 10px 14px;
+  border-radius: 999px;
+  border: 2px solid var(--pink-soft);
+  background: var(--pink-pale);
+  font-size: 0.9rem;
+  color: var(--text-dark);
+  outline: none;
+}
+
+.search-input:focus {
+  border-color: var(--pink-deep);
+  background: var(--white);
+}
+
+.btn-chip {
+  border: 2px solid var(--lavender);
+  background: var(--lavender-soft);
+  color: #6b3fa0;
+  border-radius: 999px;
+  padding: 9px 16px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.btn-chip:hover {
+  background: var(--lavender);
+  color: white;
+}
+
+.counters {
+  display: flex;
+  gap: 14px;
+  margin-bottom: 18px;
+  flex-wrap: wrap;
+}
+
+.counter {
+  font-size: 0.85rem;
+  font-weight: 700;
+  padding: 6px 14px;
+  border-radius: 999px;
+}
+
+.counter.passed {
+  background: var(--mint-soft);
+  color: #1f7a55;
+}
+
+.counter.failed {
+  background: #ffe1e6;
+  color: #c8385a;
+}
+
+.empty-state {
+  text-align: center;
+  color: var(--text-muted);
+  font-weight: 600;
+  padding: 30px 0;
+}

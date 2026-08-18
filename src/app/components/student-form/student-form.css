@@ -1,0 +1,70 @@
+.form-card {
+  background: var(--white);
+  border-radius: var(--radius-lg);
+  padding: 28px;
+  box-shadow: var(--shadow-soft);
+  border: 2px solid var(--pink-pale);
+}
+
+.form-card h3 {
+  margin-top: 0;
+  margin-bottom: 20px;
+  font-size: 1.3rem;
+}
+
+.field {
+  margin-bottom: 18px;
+}
+
+label {
+  display: block;
+  font-weight: 600;
+  font-size: 0.9rem;
+  margin-bottom: 6px;
+  color: var(--text-dark);
+}
+
+input {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: var(--radius-sm);
+  border: 2px solid var(--pink-soft);
+  background: var(--pink-pale);
+  font-size: 0.95rem;
+  color: var(--text-dark);
+  outline: none;
+  transition: border-color 0.2s, background 0.2s;
+}
+
+input::placeholder {
+  color: var(--text-muted);
+}
+
+input:focus {
+  border-color: var(--pink-deep);
+  background: var(--white);
+}
+
+.error {
+  display: block;
+  margin-top: 6px;
+  color: var(--coral);
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+
+.btn-primary {
+  width: 100%;
+  padding: 13px;
+  border: none;
+  border-radius: var(--radius-sm);
+  background: var(--pink-deep);
+  color: white;
+  font-weight: 700;
+  font-size: 1rem;
+  transition: background 0.15s;
+}
+
+.btn-primary:hover {
+  background: #ff4f91;
+}
